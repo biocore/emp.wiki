@@ -1,17 +1,17 @@
-Welcome to the wiki of the Earth Microbiome Project.
+## Welcome to the Wiki of the Earth Microbiome Project
 
-This was originally the isme14 wiki. It now hosts documentation and commentary on the EMP analysis.
+### EMP20k Workflow
 
 Processing step     | Closed reference          | Open reference                    | Swarm
 :-------------------|---------------------------|-----------------------------------|---------
 OTU picking         | SortMeRNA vs GG97 v13.8   | Sumaclust/SortMeRNA vs rep_set.fa | Swarm v2
 Taxonomy assignment | (comes with GG)           | SortMeRNA                         | (same as open-ref)
-Alignment           | (comes with GG)           | SSU-ALIGN[^a] (not PyNAST)        | (same as open-ref)
-Tree building       | (comes with GG)           | FastTreeMP[^b]                    | (same as open-ref)
+Alignment           | (comes with GG)           | SSU-ALIGN[a] (not PyNAST)         | (same as open-ref)
+Tree building       | (comes with GG)           | FastTreeMP[b]                     | (same as open-ref)
 Outputs (+Map)      | BIOM, Taxonomy, Tree      | BIOM, Taxonomy, Tree              | BIOM, Taxonomy, Tree
 
-[^a]: Greg's preferred option.
-[^b]: With double precision.
+[a]: Greg's preferred option.
+[b]: With double precision.
 
 Analysis: core        | Details and challenges
 :---------------------|-----------------------
