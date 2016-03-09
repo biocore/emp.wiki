@@ -8,8 +8,8 @@
 
 #### Extended analyses
 
-* GitHub issues -- start here: [https://github.com/biocore/emp/issues](https://github.com/biocore/emp/issues) -- work on these, add more
-* Slides from old talks: [https://github.com/biocore/emp/tree/master/presentations](https://github.com/biocore/emp/tree/master/presentations) and Google Drive
+* [GitHub issues](https://github.com/biocore/emp/issues) -- work on these, add more
+* [Slides from old talks](https://github.com/biocore/emp/tree/master/presentations) and [Google Drive]()
 * IPython notebook for plots: Seaborn, Emperor, Qiime results
 * Group significance: Dependent on specific questions
 * Machine learning: Somewhat dependent on specific questions
