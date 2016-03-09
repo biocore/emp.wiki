@@ -1,9 +1,9 @@
 #### Core analyses
 
-Alpha diversity: Calculated per sample, easily parallelizable
-Beta diversity: Daniel's parallel block UniFrac is way faster and *should* work for 7.5M tip tree
-Principal coordinates: Now works with up to 50k samples using conda installation of scipy
-Taxa summaries: Calculated per sample, easily parallelizable
+* Alpha diversity: Calculated per sample, easily parallelizable
+* Beta diversity: Daniel's parallel block UniFrac is way faster and *should* work for 7.5M tip tree
+* Principal coordinates: Now works with up to 50k samples using conda installation of scipy
+* Taxa summaries: Calculated per sample, easily parallelizable
 
 
 #### Extended analyses
