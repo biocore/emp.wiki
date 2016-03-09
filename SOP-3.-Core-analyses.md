@@ -9,7 +9,7 @@
 #### Extended analyses
 
 * [GitHub issues](https://github.com/biocore/emp/issues) -- work on these, add more
-* [Slides from old talks](https://github.com/biocore/emp/tree/master/presentations) and [Google Drive]()
+* [Slides from old talks](https://github.com/biocore/emp/tree/master/presentations) and [Google Drive](https://drive.google.com/open?id=0B5Jf0YWOCWp6eEZ5MmFYRUtvYUE)
 * IPython notebook for plots: Seaborn, Emperor, Qiime results
 * Group significance: Dependent on specific questions
 * Machine learning: Somewhat dependent on specific questions
